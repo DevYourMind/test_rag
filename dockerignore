@@ -1,0 +1,9 @@
+venv_rag/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.env
+.DS_Store
